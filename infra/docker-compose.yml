@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  transaction-service:
+    image: transaction-service:latest
+    build:
+      context: ./backend/transaction-service
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_PROFILES_ACTIVE=default
+
+  chatbot-service:
+    build:
+      context: ./frontend/chatbot-service
+    image: chatbot-service:latest
+    ports:
+      - "3001:3001"
+
+  react-portal:
+    build:
+      context: ./frontend/react-portal
+    image: react-portal:latest
+    ports:
+      - "3000:3000"
+
+# Note: Dockerfiles are not included in this scaffold. Either run services locally (mvn, npm) or add Dockerfiles for each service.

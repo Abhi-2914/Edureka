@@ -1,0 +1,34 @@
+# Java
+/target/
+/out/
+*.class
+*.jar
+
+# Maven
+/pom.xml.tag
+/pom.xml.releaseBackup
+/pom.xml.versionsBackup
+/release.properties
+
+# H2
+/data/
+
+# Node
+/node_modules/
+/frontend/**/node_modules/
+
+# React build
+/frontend/react-portal/build/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Logs
+/logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
